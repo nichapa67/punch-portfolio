@@ -1,16 +1,30 @@
-# React + Vite
+# Personal Portfolio — Nichapa Dumripattanasakul
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A personal portfolio website showcasing my background, skills, projects, and achievements as a Computer Science student.
 
-Currently, two official plugins are available:
+## 🌷 About me
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Hi! I'm **Nichapa Dumripattanasakul (Punch)**, a third-year Computer Science student at Kasetsart University with an interest in technology and software development.
 
-## React Compiler
+This portfolio is designed to introduce myself, highlight my technical skills, and showcase projects and experiences I have gained throughout my learning journey.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- **About Me** — An introduction to my background and interests.
+- **Skills** — An overview of my technical skills and technologies.
+- **Projects** — A collection of academic and personal projects.
+- **Certificates** — Certificates from university courses, online learning platforms, and technology organizations.
+- **Contact** — Ways to connect with me.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🛠️ Tech Stack
+
+- React
+- Vite
+- Tailwind CSS
+- JavaScript
+- HTML5 & CSS3
+
+## 📬 Contact
+
+- **Email:** nichapa@example.com
+- **GitHub:** [@nichapa67](https://github.com/nichapa67)
