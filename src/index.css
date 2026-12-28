@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F5EFE2;
+  --color-oatmeal: #EDE4D3;
+  --color-olive: #2C3528;
+  --color-sage: #7C8B64;
+  --color-sage-light: #98A680;
+  --color-terracotta: #C96548;
+  --color-kraft: #C6A477;
+  --color-butter: #F6EEAC;
+  --color-slate-blue: #8FAABA;
+
+  --font-editorial: "Cormorant Garamond", Georgia, serif;
+  --font-playful: "Fredoka", "Noto Sans Thai", sans-serif;
+  --font-hand: "Caveat", cursive;
+  --font-sans: "DM Sans", "Noto Sans Thai", sans-serif;
+}
+
+body {
+  background-color: #F5EFE2;
+  color: #2C3528;
+  font-family: "DM Sans", "Noto Sans Thai", sans-serif;
+  overflow-x: hidden;
+}
+
+/* แถบสีฟ้าลายทางด้านบนสุด */
+.top-stripe-trim {
+  background-color: #9bb4c3;
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.25) 0px,
+    rgba(255, 255, 255, 0.25) 4px,
+    transparent 4px,
+    transparent 20px
+  );
+  border-bottom: 2px solid rgba(44, 53, 40, 0.12);
+}
+
+/* เส้นขอบสติกเกอร์สีขาวรอบตัวคน */
+.paper-cutout {
+  filter:
+    drop-shadow(0 0 0 #fff)
+    drop-shadow(3px 0 0 #FBF8F1)
+    drop-shadow(-3px 0 0 #FBF8F1)
+    drop-shadow(0 3px 0 #FBF8F1)
+    drop-shadow(0 -3px 0 #FBF8F1)
+    drop-shadow(0 14px 20px rgba(44, 53, 40, 0.16));
+}
+
+/* แสงโคมไฟอุ่นๆ */
+.lamp-glow-overlay {
+  background: radial-gradient(
+    circle at 82% 16%,
+    rgba(255, 214, 130, 0.42) 0%,
+    rgba(246, 190, 108, 0.18) 32%,
+    transparent 75%
+  );
+  transition: opacity 0.5s ease;
+}
+
+/* เทปกระดาษ & โพสต์อิต */
+.washi-tape {
+  background: rgba(198, 164, 119, 0.55);
+  box-shadow: 0 1px 2px rgba(44, 53, 40, 0.12);
+}
+
+.sticky-note {
+  background: #F6EEAC;
+  box-shadow: 2px 5px 12px rgba(44, 53, 40, 0.14);
+  position: relative;
+}
+
+.cork-surface {
+  background-color: #E7DCC8;
+  background-image: radial-gradient(rgba(44, 53, 40, 0.08) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(var(--rot, 0deg)); }
+  50% { transform: translateY(-6px) rotate(calc(var(--rot, 0deg) + 1.5deg)); }
+}
+.sticker-float {
+  animation: floatSlow 4.8s ease-in-out infinite;
+}
+
+/* แอนิเมชันตัวอักษร P U N C H เด้งเป็นคลื่น */
+@keyframes punchWave {
+  0%, 100% {
+    transform: translateY(0px) rotate(var(--rot, 0deg)) scale(1);
+  }
+  50% {
+    transform: translateY(-10px) rotate(calc(var(--rot, 0deg) + 4deg)) scale(1.06);
+  }
+}
+
+/* แอนิเมชันตัวอักษร P U N C H เด้งเป็นคลื่นไป-กลับ (P -> H -> P) */
+@keyframes waveP {
+  0%, 100% { transform: translateY(-14px) rotate(calc(var(--rot, 0deg) + 4deg)) scale(1.08); }
+  12.5%, 87.5% { transform: translateY(0px) rotate(var(--rot, 0deg)) scale(1); }
+}
+
+@keyframes waveU {
+  0%, 25%, 75%, 100% { transform: translateY(0px) rotate(var(--rot, 0deg)) scale(1); }
+  12.5%, 87.5% { transform: translateY(-14px) rotate(calc(var(--rot, 0deg) + 4deg)) scale(1.08); }
+}
+
+@keyframes waveN {
+  0%, 12.5%, 37.5%, 62.5%, 87.5%, 100% { transform: translateY(0px) rotate(var(--rot, 0deg)) scale(1); }
+  25%, 75% { transform: translateY(-14px) rotate(calc(var(--rot, 0deg) + 4deg)) scale(1.08); }
+}
+
+@keyframes waveC {
+  0%, 25%, 50%, 75%, 100% { transform: translateY(0px) rotate(var(--rot, 0deg)) scale(1); }
+  37.5%, 62.5% { transform: translateY(-14px) rotate(calc(var(--rot, 0deg) + 4deg)) scale(1.08); }
+}
+
+@keyframes waveH {
+  0%, 37.5%, 62.5%, 100% { transform: translateY(0px) rotate(var(--rot, 0deg)) scale(1); }
+  50% { transform: translateY(-14px) rotate(calc(var(--rot, 0deg) + 4deg)) scale(1.08); }
+}
+
+.punch-letter {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.punch-letter:nth-child(1) { animation: waveP 5.2s ease-in-out infinite; }
+.punch-letter:nth-child(2) { animation: waveU 5.2s ease-in-out infinite; }
+.punch-letter:nth-child(3) { animation: waveN 5.2s ease-in-out infinite; }
+.punch-letter:nth-child(4) { animation: waveC 5.2s ease-in-out infinite; }
+.punch-letter:nth-child(5) { animation: waveH 5.2s ease-in-out infinite; }
+
+.punch-letter:hover {
+  animation-play-state: paused;
+  transform: translateY(-12px) rotate(0deg) scale(1.16) !important;
+}
